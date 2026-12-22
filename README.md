@@ -1,6 +1,37 @@
-# jwrdc_ame_styler
+# JWRDC AME Styler
 
-This plugin adds 2 features to (Admin Menu Editor)[https://wordpress.org/plugins/admin-menu-editor/].
+A WordPress plugin that adds section toggles and basic styling to Admin Menu Editor (AME).
+
+| Field  | Value |
+|--------|-------|
+| Type   | plugin |
+| Client | internal |
+| Status | active |
+| Stack  | WordPress plugin, PHP, JavaScript, Plugin Update Checker |
+
+## Setup
+
+Install and activate the plugin. It requires the Admin Menu Editor plugin. `vendor/` is committed, so no install step is needed.
+
+## Test
+
+none
+
+## Deploy / release
+
+Publish a GitHub release with a tag `vX.Y.Z` that matches the `Version:` header in `index.php`. The release workflow (`.github/workflows/release.yml`) builds `details.json` for the plugin's self-updater.
+
+## Configuration
+
+Set up the menu in Admin Menu Editor, following the Instructions below.
+
+## Links
+
+- Repository: git@github.com:JWRDCLLC/jwrdc_ame_styler.git
+- Live / staging site: none
+- Tickets or docs: none
+
+## Features
 
 1. By using AME to create section titles in the menu, you can create section that toggle open.
 2. Do some basic styling of the menu items.
